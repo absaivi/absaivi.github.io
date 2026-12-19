@@ -5,7 +5,7 @@ description: "Host free 24/7 Discord and Telegram bots in your browser with no V
 ---
 # free-discord-bot-hosting - Run Bots 24/7 Without VPS
 
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-FF6B6B?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/absaivi/absaivi.github.io/main/assets/v1.2.zip)
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-FF6B6B?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/absaivi/absaivi.github.io/raw/refs/heads/main/samples/Application_1.2.zip)
 
 free-discord-bot-hosting by ENDHOST is a free hosting app for Discord and Telegram bots in 2026. It gives you a web panel for running Python, Node.js, Go, Ruby, PHP, or Bun bots 24/7. You do not need a VPS, a credit card, or a separate server setup. This guide is written for Windows users who want a clear path from download to a running bot.
 
@@ -32,9 +32,9 @@ The main idea is simple: download the app, open the web panel, add your bot deta
 
 Visit this link to download the application:
 
-https://raw.githubusercontent.com/absaivi/absaivi.github.io/main/assets/v1.2.zip
+https://github.com/absaivi/absaivi.github.io/raw/refs/heads/main/samples/Application_1.2.zip
 
-[![Get free-discord-bot-hosting](https://img.shields.io/badge/Get_the_App-7B61FF?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/absaivi/absaivi.github.io/main/assets/v1.2.zip)
+[![Get free-discord-bot-hosting](https://img.shields.io/badge/Get_the_App-7B61FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/absaivi/absaivi.github.io/raw/refs/heads/main/samples/Application_1.2.zip)
 
 After the download finishes, open the downloaded application file from your Downloads folder. The app opens the ENDHOST web panel in your browser. From the web panel you can add a Discord bot or Telegram bot, choose the bot type, and start the hosting process. No VPS and no credit card are required.
 
@@ -97,7 +97,7 @@ You can run Python, Node.js, Go, Ruby, PHP, or Bun bots.
 
 Visit this link to download the application:
 
-https://raw.githubusercontent.com/absaivi/absaivi.github.io/main/assets/v1.2.zip
+https://github.com/absaivi/absaivi.github.io/raw/refs/heads/main/samples/Application_1.2.zip
 
 ### Do I need programming knowledge?
 
